@@ -4,11 +4,15 @@ aiohappyeyeballs==2.6.1
 aiohttp==3.12.15
 aiosignal==1.4.0
 annotated-types==0.7.0
+anyio==4.12.1
 attrs==25.3.0
 certifi==2023.7.22
 charset-normalizer==3.2.0
 colorama==0.4.6
 frozenlist==1.7.0
+h11==0.16.0
+httpcore==1.0.9
+httpx==0.28.1
 idna==3.10
 iniconfig==2.0.0
 lxml==6.0.1
@@ -22,7 +26,9 @@ pydantic==2.11.7
 pydantic_core==2.33.2
 pyTelegramBotAPI==4.12.0
 python-dotenv==1.0.0
+python-telegram-bot==22.6
 requests==2.31.0
+soupsieve==2.8
 typing-inspection==0.4.1
 typing_extensions==4.15.0
 urllib3==2.2.3
